@@ -1,0 +1,175 @@
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero__description {
+    font-size: 1.2rem;
+    color: var(--boss);
+}
+
+.products {
+    margin-bottom: 40px;
+}
+
+.products__title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.products__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid var(--colors);
+    padding: 20px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+    
+}
+.product-card::after{
+    content: "";
+    position: absolute;
+    background-color: #d9fc78;
+    width:  0;
+    height: 100%;
+    left: 0;
+    top: 0;
+    transition:  1.3s cubic-bezier(0.23, 1, 0.320, 1);
+    
+}
+.product-card:hover::after{
+    width: 100%;
+    
+}
+
+.product-card__image {
+    width: 100%;
+    height: auto;
+    max-width: 200px;
+    margin-bottom: 15px;
+    
+}
+
+.product-card__title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.product-card__price {
+    font-size: 1.2rem;
+    color: var(--boss);
+    margin-bottom: 15px;
+        position: relative;
+    z-index: 1;
+    color: cadetblue;
+
+}
+
+.product-card__button {
+    background-color: rgb(240, 229, 101);
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.6s;
+        position: relative;
+    z-index: 1;
+}
+
+.product-card__button:hover {
+    background-color: #ff2600;
+}
+
+.sidebar {
+    background-color: var(--colors);
+    padding: 20px;
+    margin-bottom: 40px;
+  
+
+}
+.sidebar::after{
+    content: "";
+    position: absolute;
+    background-color: #0400ff;
+    width:  100%;
+    height: 0;
+    left: 0;
+    top: 0;
+    transition:  1.3s cubic-bezier(0.23, 1, 0.320, 1);
+    
+}
+.sidebar:hover::after{
+    height: 100%;
+    
+}
+
+.sidebar__title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+        position: relative;
+    z-index: 1;
+}
+
+.sidebar__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+        position: relative;
+    z-index: 1;
+}
+
+.sidebar__list-item a {
+    color: black;
+    padding: 5px 0;
+    transition: color 0.7s;
+}
+
+.sidebar__list-item a:hover {
+    color: rgb(226, 255, 109);
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer__text {
+    margin-bottom: 10px;
+}
+
+.footer__list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer__list-item a {
+    color: white;
+    transition: color 0.7s;
+}
+
+.footer__list-item a:hover {
+    color: rgb(226, 255, 109);
+}
